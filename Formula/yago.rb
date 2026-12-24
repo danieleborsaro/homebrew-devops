@@ -9,16 +9,16 @@ class Yago < Formula
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/danieleborsaro/yago/releases/download/v0.6.0/yago_0.6.0_Darwin_x86_64.tar.gz"
-      sha256 "3a1831f8fa47ae473b42535b374803d987bfc514af8b532aa4244d7d5fb87ed4"
+      url "https://github.com/danieleborsaro/yago/releases/download/v0.7.0/yago_0.7.0_Darwin_x86_64.tar.gz"
+      sha256 "595b912b6d89b8466c8ffb2802ebd8195417c26cf6f437c8af4bb6f2c4a23992"
 
       define_method(:install) do
         bin.install "yago"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/danieleborsaro/yago/releases/download/v0.6.0/yago_0.6.0_Darwin_arm64.tar.gz"
-      sha256 "8c90d126dd965de1f7d7d49005d315c42108a631973cc667de5d0b5dbc66ab67"
+      url "https://github.com/danieleborsaro/yago/releases/download/v0.7.0/yago_0.7.0_Darwin_arm64.tar.gz"
+      sha256 "d1569a75b2bb6c53d7181fbcd040a5b9c160578c2140c796c8bea4b61e603663"
 
       define_method(:install) do
         bin.install "yago"
@@ -28,15 +28,15 @@ class Yago < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/danieleborsaro/yago/releases/download/v0.6.0/yago_0.6.0_Linux_x86_64.tar.gz"
-      sha256 "b9aaaa202bdb484ea791b4af37fe845f5d6ba76d2138b5cab5d25d6e8efe15bd"
+      url "https://github.com/danieleborsaro/yago/releases/download/v0.7.0/yago_0.7.0_Linux_x86_64.tar.gz"
+      sha256 "520065e8f06d01d1fcc347f848c7ffe8125e097148425d3469925c34cf8e4b83"
       define_method(:install) do
         bin.install "yago"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/danieleborsaro/yago/releases/download/v0.6.0/yago_0.6.0_Linux_arm64.tar.gz"
-      sha256 "b29eaf6ca52c7ac86c224b4b89bd572cb8f5b20176473f5cdd885c88796de5b4"
+      url "https://github.com/danieleborsaro/yago/releases/download/v0.7.0/yago_0.7.0_Linux_arm64.tar.gz"
+      sha256 "0837cd3d9aa8ddf66cfeac7f78aa778680e04a385e6add66e864e650208c5578"
       define_method(:install) do
         bin.install "yago"
       end
